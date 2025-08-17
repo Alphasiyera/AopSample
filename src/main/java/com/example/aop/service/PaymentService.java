@@ -1,0 +1,6 @@
+package com.example.aop.service;
+
+public interface PaymentService {
+
+    public void paymentMethod();
+}
